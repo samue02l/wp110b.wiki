@@ -1,4 +1,5 @@
 ## 以下是我的學習筆記
-[HTML]
-[CSS]
-[JavaScript]
+1. HTML
+2. CSS
+3. JavaScript
+
